@@ -1,0 +1,212 @@
+[
+  {
+    "seed": 11,
+    "stage": "cold",
+    "sampler": "first",
+    "before": 0.09225494425580515,
+    "after": 0.07554428959381489
+  },
+  {
+    "seed": 11,
+    "stage": "cold",
+    "sampler": "last",
+    "before": 0.09225494425580515,
+    "after": 0.07578150225666981
+  },
+  {
+    "seed": 11,
+    "stage": "cold",
+    "sampler": "uniform",
+    "before": 0.09225494425580515,
+    "after": 0.07538990498298817
+  },
+  {
+    "seed": 11,
+    "stage": "warm",
+    "sampler": "first",
+    "before": 0.07607090117663244,
+    "after": 0.06591326700773414
+  },
+  {
+    "seed": 11,
+    "stage": "warm",
+    "sampler": "last",
+    "before": 0.07607090117663244,
+    "after": 0.0673997958047823
+  },
+  {
+    "seed": 11,
+    "stage": "warm",
+    "sampler": "uniform",
+    "before": 0.07607090117663244,
+    "after": 0.06593279998352528
+  },
+  {
+    "seed": 23,
+    "stage": "cold",
+    "sampler": "first",
+    "before": 0.09225494425580515,
+    "after": 0.0759283562957794
+  },
+  {
+    "seed": 23,
+    "stage": "cold",
+    "sampler": "last",
+    "before": 0.09225494425580515,
+    "after": 0.07795793925029366
+  },
+  {
+    "seed": 23,
+    "stage": "cold",
+    "sampler": "uniform",
+    "before": 0.09225494425580515,
+    "after": 0.07578761645436335
+  },
+  {
+    "seed": 23,
+    "stage": "warm",
+    "sampler": "first",
+    "before": 0.07573486239829381,
+    "after": 0.06629220324716582
+  },
+  {
+    "seed": 23,
+    "stage": "warm",
+    "sampler": "last",
+    "before": 0.07573486239829381,
+    "after": 0.06755038761513803
+  },
+  {
+    "seed": 23,
+    "stage": "warm",
+    "sampler": "uniform",
+    "before": 0.07573486239829381,
+    "after": 0.06581978548779047
+  },
+  {
+    "seed": 37,
+    "stage": "cold",
+    "sampler": "first",
+    "before": 0.09225494425580515,
+    "after": 0.07608343720264635
+  },
+  {
+    "seed": 37,
+    "stage": "cold",
+    "sampler": "last",
+    "before": 0.09225494425580515,
+    "after": 0.07851814213486163
+  },
+  {
+    "seed": 37,
+    "stage": "cold",
+    "sampler": "uniform",
+    "before": 0.09225494425580515,
+    "after": 0.07639410040007436
+  },
+  {
+    "seed": 37,
+    "stage": "warm",
+    "sampler": "first",
+    "before": 0.07560486264169076,
+    "after": 0.06563587318255278
+  },
+  {
+    "seed": 37,
+    "stage": "warm",
+    "sampler": "last",
+    "before": 0.07560486264169076,
+    "after": 0.06749848475625145
+  },
+  {
+    "seed": 37,
+    "stage": "warm",
+    "sampler": "uniform",
+    "before": 0.07560486264169076,
+    "after": 0.06565062857820349
+  },
+  {
+    "seed": 53,
+    "stage": "cold",
+    "sampler": "first",
+    "before": 0.09225494425580515,
+    "after": 0.07583694950743272
+  },
+  {
+    "seed": 53,
+    "stage": "cold",
+    "sampler": "last",
+    "before": 0.09225494425580515,
+    "after": 0.07804979552807431
+  },
+  {
+    "seed": 53,
+    "stage": "cold",
+    "sampler": "uniform",
+    "before": 0.09225494425580515,
+    "after": 0.07584949731669494
+  },
+  {
+    "seed": 53,
+    "stage": "warm",
+    "sampler": "first",
+    "before": 0.07637991925216675,
+    "after": 0.06613929258039479
+  },
+  {
+    "seed": 53,
+    "stage": "warm",
+    "sampler": "last",
+    "before": 0.07637991925216675,
+    "after": 0.06697026689973246
+  },
+  {
+    "seed": 53,
+    "stage": "warm",
+    "sampler": "uniform",
+    "before": 0.07637991925216675,
+    "after": 0.0655277121843273
+  },
+  {
+    "seed": 71,
+    "stage": "cold",
+    "sampler": "first",
+    "before": 0.09225494425580515,
+    "after": 0.07616619570573642
+  },
+  {
+    "seed": 71,
+    "stage": "cold",
+    "sampler": "last",
+    "before": 0.09225494425580515,
+    "after": 0.07862407372040264
+  },
+  {
+    "seed": 71,
+    "stage": "cold",
+    "sampler": "uniform",
+    "before": 0.09225494425580515,
+    "after": 0.07619481681053572
+  },
+  {
+    "seed": 71,
+    "stage": "warm",
+    "sampler": "first",
+    "before": 0.07672553803736834,
+    "after": 0.06586360345094325
+  },
+  {
+    "seed": 71,
+    "stage": "warm",
+    "sampler": "last",
+    "before": 0.07672553803736834,
+    "after": 0.06831161618004458
+  },
+  {
+    "seed": 71,
+    "stage": "warm",
+    "sampler": "uniform",
+    "before": 0.07672553803736834,
+    "after": 0.06567052225799228
+  }
+]
